@@ -1,6 +1,13 @@
 {
-  "code": 6,
-  "name": "1.4.0-test.3",
-  "publishedAt": "2026-12-21T10:51:14.834849+00:00",
-  "notes": []
+  "code": 7,
+  "name": "1.4.0",
+  "publishedAt": "2026-12-21T10:53:19.615324+00:00",
+  "notes": [
+    "Installation propos\u00e9e automatiquement depuis Chrome Android.",
+    "D\u00e9tection automatique des mises \u00e0 jour et t\u00e9l\u00e9chargement direct.",
+    "Publication automatique de l\u2019APK sign\u00e9 et du manifeste de version.",
+    "Interface gaming, logo officiel et notes de version.",
+    "Version Android et recherche manuelle dans le profil.",
+    "Rappel discret des mises \u00e0 jour report\u00e9es."
+  ]
 }
