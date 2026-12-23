@@ -1,13 +1,12 @@
 {
-  "code": 7,
-  "name": "1.4.0",
-  "publishedAt": "2026-12-21T10:53:19.615324+00:00",
+  "code": 25,
+  "name": "1.5.0",
+  "publishedAt": "2026-12-23T19:12:55.817095+00:00",
   "notes": [
-    "Installation propos\u00e9e automatiquement depuis Chrome Android.",
-    "D\u00e9tection automatique des mises \u00e0 jour et t\u00e9l\u00e9chargement direct.",
-    "Publication automatique de l\u2019APK sign\u00e9 et du manifeste de version.",
-    "Interface gaming, logo officiel et notes de version.",
-    "Version Android et recherche manuelle dans le profil.",
-    "Rappel discret des mises \u00e0 jour report\u00e9es."
+    "Notifications distantes Firebase sur le compte connect\u00e9.",
+    "Association automatique et renouvellement s\u00e9curis\u00e9 du jeton.",
+    "Rappels de r\u00e9vision apr\u00e8s 24 h sans mission, \u00e0 18 h 15 (hors mardi).",
+    "Activation et d\u00e9sactivation des rappels depuis les param\u00e8tres Android.",
+    "Protection contre les doublons et les notifications d\u2019une ancienne association."
   ]
 }
