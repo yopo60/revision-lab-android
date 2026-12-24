@@ -1,12 +1,12 @@
 {
-  "code": 25,
-  "name": "1.5.0",
-  "publishedAt": "2026-12-23T19:12:55.817095+00:00",
+  "code": 28,
+  "name": "1.6.0",
+  "publishedAt": "2026-12-24T14:37:04.499701+00:00",
   "notes": [
-    "Notifications distantes Firebase sur le compte connect\u00e9.",
-    "Association automatique et renouvellement s\u00e9curis\u00e9 du jeton.",
-    "Rappels de r\u00e9vision apr\u00e8s 24 h sans mission, \u00e0 18 h 15 (hors mardi).",
-    "Activation et d\u00e9sactivation des rappels depuis les param\u00e8tres Android.",
-    "Protection contre les doublons et les notifications d\u2019une ancienne association."
+    "Application autonome avec WebView int\u00e9gr\u00e9e, sans lancement de Chrome.",
+    "Interface plein \u00e9cran sans barre native permanente.",
+    "Notifications et mises \u00e0 jour accessibles depuis les menus existants.",
+    "Progression synchronis\u00e9e et rappels Firebase conserv\u00e9s.",
+    "Navigation limit\u00e9e \u00e0 REVISION LAB et installation soumise aux autorisations Android."
   ]
 }
