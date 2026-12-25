@@ -1,12 +1,10 @@
 {
-  "code": 28,
-  "name": "1.6.0",
-  "publishedAt": "2026-12-24T14:37:04.499701+00:00",
+  "code": 30,
+  "name": "1.7.0",
+  "publishedAt": "2026-12-25T12:59:57.576169+00:00",
   "notes": [
-    "Application autonome avec WebView int\u00e9gr\u00e9e, sans lancement de Chrome.",
-    "Interface plein \u00e9cran sans barre native permanente.",
-    "Notifications et mises \u00e0 jour accessibles depuis les menus existants.",
-    "Progression synchronis\u00e9e et rappels Firebase conserv\u00e9s.",
-    "Navigation limit\u00e9e \u00e0 REVISION LAB et installation soumise aux autorisations Android."
+    "Notifications de publication des nouvelles missions.",
+    "Regroupement des nouvelles missions par lot et protection de la liaison au compte \u00e9l\u00e8ve.",
+    "Rappels d\u2019inactivit\u00e9 conserv\u00e9s."
   ]
 }
