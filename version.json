@@ -1,10 +1,10 @@
 {
-  "code": 30,
-  "name": "1.7.0",
-  "publishedAt": "2026-12-25T12:59:57.576169+00:00",
+  "code": 31,
+  "name": "1.7.1",
+  "publishedAt": "2026-12-25T15:26:31.011853+00:00",
   "notes": [
-    "Notifications de publication des nouvelles missions.",
-    "Regroupement des nouvelles missions par lot et protection de la liaison au compte \u00e9l\u00e8ve.",
-    "Rappels d\u2019inactivit\u00e9 conserv\u00e9s."
+    "Correction de la version Android transmise \u00e0 REVISION LAB : elle est d\u00e9sormais issue automatiquement de la compilation.",
+    "Fin des propositions r\u00e9p\u00e9t\u00e9es de mise \u00e0 jour apr\u00e8s installation r\u00e9ussie.",
+    "Notifications de nouvelles missions et rappels d\u2019inactivit\u00e9 conserv\u00e9s."
   ]
 }
